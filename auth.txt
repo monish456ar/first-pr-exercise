@@ -1,0 +1,6 @@
+Authentication Module
+
+1. User Login
+2. User Logout
+3. Session Management
+4. Password Verification
